@@ -3,6 +3,8 @@ Welcome to the OpenTitles wiki!
 # Adding to the media definitions
 To add a website to the list of media you should fork this project, edit media.json according to the template below and subsequently make a pull request. Note that you should add your suggested website under the corresponding nation ID, such as NL, US, BE, DE, FR, etc. If one is not present, please add one in accordance with [ISO 3166 alpha-2](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes).
 
+Make sure you also add the domain to manifest.json.
+
 Format:
 ```json
 {
